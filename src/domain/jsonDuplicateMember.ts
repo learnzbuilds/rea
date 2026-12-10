@@ -41,7 +41,7 @@ export const findDuplicateJsonMember = (
       names.add(name);
       continue;
     }
-    switch (text[index]) {
+    switch (text.charAt(index)) {
       case "{":
         open.push(new Set());
         expectName = true;
